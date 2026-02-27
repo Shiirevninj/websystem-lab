@@ -1,0 +1,272 @@
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f9f9f9;
+}
+
+/* Header */
+.app-header {
+  height: 65px;
+  background: white;
+  border-bottom: 0.9px solid #e4e4e4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  gap: 24px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  width: 22px;
+  height: 21px;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: 3.13px;
+  text-transform: uppercase;
+  color: #060606;
+  white-space: nowrap;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #727272;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.header-nav-item:hover {
+  background: rgba(255, 75, 0, 0.05);
+  color: #ff4b00;
+}
+
+.header-nav-item.active {
+  background: #ff4b00;
+  color: white;
+}
+
+.nav-icon {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-label {
+  text-align: left;
+}
+
+/* .header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: 0 auto;
+} */
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.header-search {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 11px;
+  border: 0.93px solid #ff4b00;
+  border-radius: 3.7px;
+  width: 335px;
+  background: white;
+}
+
+.search-icon {
+  color: #afafaf;
+  flex-shrink: 0;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  color: #060606;
+  font-family: "Inter", sans-serif;
+}
+
+.search-input::placeholder {
+  color: #afafaf;
+}
+
+.search-shortcuts {
+  display: flex;
+  gap: 7px;
+}
+
+.search-shortcuts kbd {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  background: rgba(255, 75, 0, 0.06);
+  color: #ff4b00;
+  border-radius: 2px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.notification-btn {
+  position: relative;
+  width: 33px;
+  height: 32px;
+  background: white;
+  border: 0.67px solid #e7eae9;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #000;
+  transition: all 0.2s;
+}
+
+.notification-btn:hover {
+  background: #f9f9f9;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  background: #d34645;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-name {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  color: #000;
+}
+
+.profile-arrow {
+  font-size: 10px;
+  color: #727272;
+}
+
+/* Page Content */
+.page-content {
+  flex: 1;
+  padding: 22px 50px;
+  background: white;
+  overflow-y: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .app-header {
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .header-left {
+    gap: 16px;
+  }
+
+  .logo-text {
+    font-size: 16px;
+    letter-spacing: 2px;
+  }
+
+  .header-nav {
+    gap: 4px;
+  }
+
+  .header-nav-item {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .nav-icon {
+    font-size: 14px;
+  }
+
+  .header-center {
+    display: none;
+  }
+
+  .header-search {
+    width: 200px;
+  }
+
+  .page-content {
+    padding: 16px 20px;
+  }
+
+  .profile-name {
+    display: none;
+  }
+}

@@ -1,0 +1,198 @@
+.assignments-container {
+  max-width: 1000px;
+}
+
+.assignments-header {
+  margin-bottom: 32px;
+}
+
+.assignments-title {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #211c37;
+  margin: 0 0 4px 0;
+}
+
+.assignments-subtitle {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  color: #85878d;
+  margin: 0;
+}
+
+.assignments-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #e4e4e4;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-number {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #211c37;
+  margin-bottom: 8px;
+}
+
+.stat-number.pending-color {
+  color: #f59e0b;
+}
+
+.stat-number.submitted-color {
+  color: #10b981;
+}
+
+.stat-number.late-color {
+  color: #ef4444;
+}
+
+.stat-label {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #85878d;
+}
+
+.assignments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.assignment-card {
+  background: white;
+  border: 1px solid #e4e4e4;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s;
+}
+
+.assignment-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #ff4b00;
+}
+
+.assignment-card.pending {
+  border-left: 4px solid #f59e0b;
+}
+
+.assignment-card.submitted {
+  border-left: 4px solid #10b981;
+}
+
+.assignment-card.late {
+  border-left: 4px solid #ef4444;
+}
+
+.assignment-icon {
+  width: 48px;
+  height: 48px;
+  background: #f9fafb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.assignment-content {
+  flex: 1;
+}
+
+.assignment-title {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #211c37;
+  margin: 0 0 6px 0;
+}
+
+.assignment-course {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 12px 0;
+}
+
+.assignment-meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  color: #85878d;
+}
+
+.assignment-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-icon.pending {
+  color: #f59e0b;
+}
+
+.status-icon.submitted {
+  color: #10b981;
+}
+
+.status-icon.late {
+  color: #ef4444;
+}
+
+.status-text {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-text.pending {
+  color: #f59e0b;
+}
+
+.status-text.submitted {
+  color: #10b981;
+}
+
+.status-text.late {
+  color: #ef4444;
+}
+
+.submit-btn {
+  padding: 10px 24px;
+  background: #ff4b00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.submit-btn:hover {
+  background: #e64400;
+  transform: translateY(-2px);
+}

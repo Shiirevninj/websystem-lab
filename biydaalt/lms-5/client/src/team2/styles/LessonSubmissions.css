@@ -1,0 +1,188 @@
+.lesson-submissions-page {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.lesson-submissions-header {
+  margin-bottom: 40px;
+}
+
+.lesson-submissions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lesson-submission-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  transition: box-shadow 0.2s;
+}
+
+.lesson-submission-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.submission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.submission-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.submission-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.edit-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #ff4b00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.edit-btn:hover {
+  background: #e64300;
+}
+
+.submission-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.file-info-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.file-name {
+  flex: 1;
+  font-size: 14px;
+  color: #111827;
+  font-weight: 500;
+}
+
+.file-size {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.download-mini-btn {
+  padding: 6px;
+  background: #ff4b00;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.download-mini-btn:hover {
+  background: #e64300;
+}
+
+.video-info-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.video-label {
+  font-size: 14px;
+  color: #111827;
+  font-weight: 500;
+}
+
+.video-info-row a {
+  color: #ff4b00;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.video-info-row a:hover {
+  text-decoration: underline;
+}
+
+.grade-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.grade-label {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.grade-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #059669;
+}
+
+.submission-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 12px;
+  border-top: 1px solid #f3f4f6;
+  margin-top: 12px;
+}
+
+.view-detail-btn {
+  padding: 8px 20px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.view-detail-btn:hover {
+  background: #4f46e5;
+}

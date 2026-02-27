@@ -1,0 +1,282 @@
+.submitted-assignment-view {
+  background: white;
+  min-height: 100vh;
+  padding: 20px 40px;
+}
+
+.back-nav {
+  margin-bottom: 20px;
+}
+
+.back-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: #9e9ea0;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.back-link:hover {
+  color: #3b3c3c;
+}
+
+/* Tab Navigation */
+.tab-navigation {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tab-button {
+  background: transparent;
+  border: none;
+  padding: 12px 24px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #6b7280;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.tab-button:hover {
+  color: #374151;
+  background: #f9fafb;
+}
+
+.tab-button.active {
+  color: #111827;
+  background: #f3f4f6;
+  border-bottom-color: #3b82f6;
+}
+
+/* Section Title */
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+/* Submission Table */
+.submission-table {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  border-bottom: 1px solid #e5e7eb;
+  min-height: 60px;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-label {
+  background: #f9fafb;
+  padding: 20px 24px;
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  border-right: 1px solid #e5e7eb;
+}
+
+.table-value {
+  background: white;
+  padding: 20px 24px;
+  font-size: 14px;
+  color: #374151;
+  display: flex;
+  align-items: center;
+}
+
+.table-value.status-reviewed {
+  color: #059669;
+  font-weight: 500;
+}
+
+.table-value.status-early {
+  color: #059669;
+}
+
+/* File Item */
+.file-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f0f9ff;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.file-item:last-child {
+  margin-bottom: 0;
+}
+
+.file-icon-wrapper {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.file-icon-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.file-info-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.file-name-text {
+  font-size: 14px;
+  color: #0284c7;
+  font-weight: 500;
+}
+
+.file-date-text {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Video Item */
+.video-item-new {
+  width: 100%;
+  max-width: 560px;
+}
+
+.video-item-new iframe {
+  width: 100%;
+  height: 315px;
+  border-radius: 8px;
+}
+
+/* Text Box */
+.text-box {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  width: 100%;
+}
+
+/* Comments Section */
+.comments-row .table-value {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.comments-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: #3b82f6;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.comments-toggle:hover {
+  color: #2563eb;
+}
+
+.comments-section {
+  width: 100%;
+  margin-top: 16px;
+}
+
+/* Delete Confirmation */
+.delete-confirmation {
+  padding: 32px 0;
+}
+
+.delete-warning {
+  font-size: 15px;
+  color: #6b7280;
+  margin-bottom: 32px;
+}
+
+.delete-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-cancel {
+  padding: 10px 24px;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  color: #374151;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.btn-delete {
+  padding: 10px 24px;
+  background: #ef4444;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .submitted-assignment-view {
+    padding: 20px;
+  }
+
+  .table-row {
+    grid-template-columns: 1fr;
+  }
+
+  .table-label {
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .delete-actions {
+    flex-direction: column;
+  }
+
+  .btn-cancel,
+  .btn-delete {
+    width: 100%;
+  }
+}
